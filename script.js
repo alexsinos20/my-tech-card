@@ -12,4 +12,5 @@ function showPersonalMessage() {
   // Γράψε JavaScript ώστε το στοιχείο result να εμφανίζει
   // μία δική σου φράση όταν πατάμε το κουμπί.
   // Χρησιμοποίησε το textContent.
+  result.textContent = " Το experimental branch λειτουργεί.";
 }
